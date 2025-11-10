@@ -1,0 +1,21 @@
+const mongoose=require("mongoose")
+const  productschema=new mongoose.Schema({
+        id:String,
+
+    name:String,
+
+    price:String,
+
+    rating:String,
+
+    review:String,
+
+    desc:String,
+
+    img:String,
+
+    category:String,
+    subcategory:String,
+})
+const Product=mongoose.model("product",productschema);
+module.exports=Product
